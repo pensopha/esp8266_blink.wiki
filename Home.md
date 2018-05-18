@@ -64,3 +64,8 @@ The reason is because we connect external LED to D1 and we want it blink
 ![](https://cdn-images-1.medium.com/max/800/1*6xu4zW6xPawfNZKv2PIt8w.png)
 
 Click ✔︎ for verify and click → for Upload to NodeMCU
+
+Donate me for a coffee time
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://paypal.me/pensopha/25)
+
+For more topics in [https://medium.com/patcyber](https://medium.com/patcyber)
